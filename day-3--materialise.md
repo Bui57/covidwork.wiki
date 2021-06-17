@@ -1,0 +1,1 @@
+Today we learnt about materialise and we made cards that displayed information and a Navbar. It looked way better and we can alter the font and things to make it look nicer.
