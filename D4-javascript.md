@@ -1,0 +1,1 @@
+Today we learnt about javascript and we made a times table solver. We first set the input variable and the output variable and defind the function maketimes, which got a variable nums for its input and multiplied i with nums and the output is being recorded by the myHTML variable.
