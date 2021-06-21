@@ -1,0 +1,1 @@
+Today we explored different data types and the json data type. An array with objects in it. We devised a for loop to get the data out.
