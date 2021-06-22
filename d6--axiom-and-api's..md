@@ -1,0 +1,1 @@
+Today we learnt about api' and learnt how to access them for data for your own website. We also learnt the sorting function and sorted the top ten countries with the most cases.
